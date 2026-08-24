@@ -1,0 +1,19 @@
+{
+  "name": "weather-dashboard",
+  "version": "1.0.0",
+  "description": "A beautiful weather dashboard with real-time data from OpenWeatherMap API",
+  "main": "app.js",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "dev": "python -m http.server 3000"
+  },
+  "keywords": [
+    "weather",
+    "dashboard",
+    "api",
+    "openweathermap",
+    "forecast"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
